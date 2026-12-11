@@ -4,7 +4,7 @@ Who are your team members?
 River Rodriguez, Momo Rodriguez (me)
 
 Who did what?
-Momo worked on the major mod and background, while River worked on the minor mod and sprites.
+Momo worked on the major mod (ANGELBUNNYOFDOOM or player's second weapon) and background, while River worked on the minor mod (kill counter) and sprites.
 
 What are the modifications you made to the game?
 The following modifications have been made to our game:
